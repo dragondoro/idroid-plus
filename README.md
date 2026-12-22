@@ -1,108 +1,142 @@
-iDroid+
+<div align="center">iDroid+
 
-Extending iDroid. Expanding compatibility. Improving the experience.
+A more complete iOS experience on Android.
 
-iDroid+ is an independent, community-driven development project focused on extending the capabilities of "iDroid" (https://github.com/tiann/iDroid).
+An independent community-driven project extending the capabilities of iDroid through hardware compatibility, system integration and performance improvements.
 
-Our goal is to improve hardware compatibility, system integration, performance and overall functionality, bringing a more complete iOS experience to supported Android hardware.
+<br>"Status" (https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-blue?style=for-the-badge)
+"Platform" (https://img.shields.io/badge/PLATFORM-ANDROID-black?style=for-the-badge)
+"Project" (https://img.shields.io/badge/PROJECT-OPEN%20SOURCE-green?style=for-the-badge)
 
-iDroid+ is an independent project and is not affiliated with or endorsed by Apple.
+<br>"ROADMAP" (ROADMAP.md) · "CONTRIBUTING" (CONTRIBUTING.md) · "ISSUES" (../../issues)
 
 ---
 
-Vision
+</div>✦ About
 
-We believe iDroid has significant potential beyond its current implementation.
+iDroid+ is an independent development initiative built upon the original "iDroid" (https://github.com/tiann/iDroid) project.
 
-iDroid+ aims to explore and develop improvements in:
+Our mission is to expand its capabilities, improve hardware compatibility and investigate ways to deliver a more complete iOS experience across Android devices.
 
-- Hardware compatibility
-- Camera and multimedia integration
-- Graphics and rendering
-- Connectivity and networking
-- System services
-- Input and sensor integration
-- Performance and stability
+We focus on engineering rather than visual imitation.
 
-Our long-term objective is to make the iDroid experience more complete, reliable and compatible with additional hardware.
+---
 
-Features
+◈ Development Focus
 
-Development is ongoing.
+<table>
+<tr>
+<td width="50%">◉ Hardware Compatibility
 
-Planned areas of development include:
+Investigating deeper integration with Android hardware, including sensors, cameras and other device components.
+
+</td>
+<td width="50%">◈ Graphics & Performance
+
+Exploring rendering improvements, GPU compatibility and system-level optimization.
+
+</td>
+</tr>
+<tr>
+<td width="50%">◉ System Integration
+
+Improving communication between the iOS environment and underlying Android hardware.
+
+</td>
+<td width="50%">◈ Connectivity
+
+Researching networking, Bluetooth, Wi-Fi and peripheral compatibility.
+
+</td>
+</tr>
+</table>---
+
+▸ Project Status
 
 Component| Status
-Hardware compatibility| Research
-Camera integration| Planned
-Audio integration| Research
-GPU optimization| Planned
-Wi-Fi and Bluetooth| Research
-Sensor integration| Planned
-System integration| Planned
-Performance optimization| Planned
+Architecture research| 🟡 In progress
+Hardware compatibility| 🟡 Research
+GPU improvements| ⚪ Planned
+Camera integration| ⚪ Planned
+Audio integration| ⚪ Planned
+Connectivity| ⚪ Research
+Performance optimization| ⚪ Planned
 
-Features will only be marked as implemented once they have been tested.
+Statuses represent iDroid+ development, not existing upstream functionality.
 
-Device Support
+---
 
-Our initial hardware research target is the Samsung Galaxy S25 Ultra.
+▸ Roadmap
 
-Device support is not guaranteed. Hardware compatibility depends on the underlying iDroid architecture and the availability of suitable integration methods.
+01 — Foundation
 
-Roadmap
+- Repository infrastructure
+- Architecture analysis
+- Identify existing limitations
+- Development environment
 
-Phase 1 — Research
+02 — Core Development
 
-- Analyze the original iDroid architecture.
-- Identify existing limitations.
-- Investigate hardware compatibility.
-- Establish development infrastructure.
+- Hardware compatibility research
+- Graphics improvements
+- System integration
 
-Phase 2 — Core Improvements
+03 — Extended Functionality
 
-- Improve existing compatibility components.
-- Investigate graphics and rendering improvements.
-- Develop hardware integration components.
+- Camera and multimedia
+- Connectivity
+- Sensor integration
 
-Phase 3 — System Integration
+04 — Optimization
 
-- Improve camera and multimedia support.
-- Investigate connectivity.
-- Improve sensor integration.
+- Performance improvements
+- Stability
+- Additional device research
 
-Phase 4 — Optimization
+See "ROADMAP.md" (ROADMAP.md) for details.
 
-- Improve performance.
-- Resolve compatibility issues.
-- Expand supported hardware where feasible.
+---
 
-Development
+▸ Target Hardware
 
-iDroid+ is developed independently and builds upon the work of the original iDroid project.
+Our initial hardware research target:
 
-Development follows the original project's licensing requirements and respects applicable intellectual property restrictions.
+<div align="center">Samsung Galaxy S25 Ultra
 
-Contributing
+Qualcomm Snapdragon platform
 
-Contributions, technical discussions, bug reports and research are welcome.
+Initial research and compatibility investigations.
 
-Before submitting changes, please review our contribution guidelines.
+</div>Device support is experimental and not guaranteed.
 
-Credits and Acknowledgements
+---
 
-iDroid+ would not exist without the original work behind iDroid.
+▸ Credits
 
-Original project: "iDroid" (https://github.com/tiann/iDroid)
+iDroid+ builds upon the work of the original iDroid project.
 
-Original developer: "weishu" (https://github.com/tiann)
+Original project: "tiann/iDroid" (https://github.com/tiann/iDroid)
 
-All original authors retain credit for their respective contributions.
+Original developer: "@tiann" (https://github.com/tiann)
 
-iDroid+ is an independent extension project and is not an official continuation or successor of the original repository.
+We acknowledge and respect all original contributors and their respective licenses.
 
-License
+---
 
-iDroid+ follows the licensing requirements of the original components it incorporates.
+▸ Disclaimer
 
-Individual components may retain their original licenses. See the relevant source directories and LICENSE files for details.
+iDroid+ is an independent, community-driven project.
+
+It is not affiliated with, endorsed by or sponsored by Apple, Samsung or the original iDroid developers.
+
+Apple, iOS and Samsung are trademarks of their respective owners.
+
+---
+
+<div align="center">iDroid+
+
+Extending possibilities. Engineering compatibility.
+
+<br>OPEN SOURCE · COMMUNITY DRIVEN · INDEPENDENT
+
+</div>
